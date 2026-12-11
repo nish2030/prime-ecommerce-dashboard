@@ -1,0 +1,10 @@
+Execute and record actual results, browser, width and any fixes in README.md.
+1. Initial load: 240 unique orders, default latest date first, 10 rows on first page; independently calculate four cards from JSON and compare.
+2. Sort Amount both ways; check numeric ordering and unchanged row count. Repeat Date and one text column.
+3. Search for a known ID (lowercase and surrounding spaces); exactly that order appears. Search nonexistent ID; empty state and zero metrics without NaN.
+4. Combine category and status filters; all matching rows satisfy both. Compare count and all four metrics against source JSON; clear filters restores 240.
+5. Click Paid revenue, Average paid order, Refunded orders and Total orders cards; verify status selection, toggling, active feedback and retained category/search.
+6. Pagination: next/previous, last page boundary, filter resets page; verify no duplicates or lost records across pages.
+7. Test 390, 768, 1440 px and intermediate widths; cards wrap fluidly, no page-level overflow; table scrolls locally and keyboard focus works.
+8. Check browser console for errors/warnings during initial load, sorting, filtering, pagination and deployed reload. Inspect component organization, ES6+ and CSS; verify no unnecessary repeated derivation on unrelated state changes (React DevTools profiler optional).
+9. Run npm run build; verify deployed URL loads and repeats search/sort/filter checks. Record actual outcomes; do not report unperformed tests as passed.

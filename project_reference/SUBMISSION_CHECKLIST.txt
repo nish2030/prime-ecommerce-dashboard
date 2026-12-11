@@ -1,0 +1,6 @@
+Submit one Google Drive folder shared Viewer with the authorized reviewer.
+[ ] README.md: component structure, installation, build, metric logic, responsive approach, actual test results and limitations.
+[ ] COMPLETION_NOTE.txt: GitHub repository URL, live deployment URL and brief completion summary. Reviewer must be able to open both links.
+[ ] Repository contains source, JSON, CSS, README and dependency files; no credentials or node_modules. Use clean milestone commits.
+[ ] Live dashboard supports four cards, sorting, filtering and responsive layout; no console errors or warnings.
+[ ] Share the single Drive folder link on SkillNexa. No change to fixed INR 847 compensation.
